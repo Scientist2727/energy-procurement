@@ -358,6 +358,7 @@ def main() -> None:
 
     # Primary: SMARD
     df = _load_smard()
+    df["timestamp_utc"] = pd.to_datetime(df["timestamp_utc"], utc=True)
     logger.info("SMARD dataframe: %d rows × %d columns", len(df), len(df.columns))
 
     # Optional: ENTSO-E (cached if fetched)
