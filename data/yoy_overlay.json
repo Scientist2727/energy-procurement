@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-10-22T02:49:41.149054+00:00",
+    "last_updated": "2026-12-20T10:21:50.261387+00:00",
     "source": "SMARD.de",
     "units": "EUR/MWh",
     "description": "DA spot price daily averages reshaped by day-of-year for the last 5 years."
@@ -8779,7 +8779,307 @@
     {
       "day_of_year": 294,
       "year": 2026,
-      "value": 219.7052941176
+      "value": 207.12625
+    },
+    {
+      "day_of_year": 295,
+      "year": 2026,
+      "value": 152.6820833333
+    },
+    {
+      "day_of_year": 296,
+      "year": 2026,
+      "value": 126.2975
+    },
+    {
+      "day_of_year": 297,
+      "year": 2026,
+      "value": 28.2891666667
+    },
+    {
+      "day_of_year": 298,
+      "year": 2026,
+      "value": 14.1320833333
+    },
+    {
+      "day_of_year": 299,
+      "year": 2026,
+      "value": 120.5983333333
+    },
+    {
+      "day_of_year": 300,
+      "year": 2026,
+      "value": 159.0658333333
+    },
+    {
+      "day_of_year": 301,
+      "year": 2026,
+      "value": 250.065
+    },
+    {
+      "day_of_year": 302,
+      "year": 2026,
+      "value": 315.0454166667
+    },
+    {
+      "day_of_year": 303,
+      "year": 2026,
+      "value": 268.63375
+    },
+    {
+      "day_of_year": 304,
+      "year": 2026,
+      "value": 251.61875
+    },
+    {
+      "day_of_year": 305,
+      "year": 2026,
+      "value": 255.7904166667
+    },
+    {
+      "day_of_year": 306,
+      "year": 2026,
+      "value": 258.4508333333
+    },
+    {
+      "day_of_year": 307,
+      "year": 2026,
+      "value": 252.3558333333
+    },
+    {
+      "day_of_year": 308,
+      "year": 2026,
+      "value": 248.4191666667
+    },
+    {
+      "day_of_year": 309,
+      "year": 2026,
+      "value": 258.99125
+    },
+    {
+      "day_of_year": 310,
+      "year": 2026,
+      "value": 276.40125
+    },
+    {
+      "day_of_year": 311,
+      "year": 2026,
+      "value": 259.2854166667
+    },
+    {
+      "day_of_year": 312,
+      "year": 2026,
+      "value": 241.6633333333
+    },
+    {
+      "day_of_year": 313,
+      "year": 2026,
+      "value": 347.1066666667
+    },
+    {
+      "day_of_year": 314,
+      "year": 2026,
+      "value": 349.435
+    },
+    {
+      "day_of_year": 315,
+      "year": 2026,
+      "value": 316.5691666667
+    },
+    {
+      "day_of_year": 316,
+      "year": 2026,
+      "value": 196.1516666667
+    },
+    {
+      "day_of_year": 317,
+      "year": 2026,
+      "value": 163.6916666667
+    },
+    {
+      "day_of_year": 318,
+      "year": 2026,
+      "value": 196.6925
+    },
+    {
+      "day_of_year": 319,
+      "year": 2026,
+      "value": 138.4020833333
+    },
+    {
+      "day_of_year": 320,
+      "year": 2026,
+      "value": 197.5241666667
+    },
+    {
+      "day_of_year": 321,
+      "year": 2026,
+      "value": 207.5304166667
+    },
+    {
+      "day_of_year": 322,
+      "year": 2026,
+      "value": 148.6883333333
+    },
+    {
+      "day_of_year": 323,
+      "year": 2026,
+      "value": 224.8495833333
+    },
+    {
+      "day_of_year": 324,
+      "year": 2026,
+      "value": 215.195
+    },
+    {
+      "day_of_year": 325,
+      "year": 2026,
+      "value": 188.1654166667
+    },
+    {
+      "day_of_year": 326,
+      "year": 2026,
+      "value": 203.8120833333
+    },
+    {
+      "day_of_year": 327,
+      "year": 2026,
+      "value": 241.3558333333
+    },
+    {
+      "day_of_year": 328,
+      "year": 2026,
+      "value": 254.4983333333
+    },
+    {
+      "day_of_year": 329,
+      "year": 2026,
+      "value": 245.72875
+    },
+    {
+      "day_of_year": 330,
+      "year": 2026,
+      "value": 293.1470833333
+    },
+    {
+      "day_of_year": 331,
+      "year": 2026,
+      "value": 301.1179166667
+    },
+    {
+      "day_of_year": 332,
+      "year": 2026,
+      "value": 189.43875
+    },
+    {
+      "day_of_year": 333,
+      "year": 2026,
+      "value": 191.3345833333
+    },
+    {
+      "day_of_year": 334,
+      "year": 2026,
+      "value": 251.975
+    },
+    {
+      "day_of_year": 335,
+      "year": 2026,
+      "value": 217.4920833333
+    },
+    {
+      "day_of_year": 336,
+      "year": 2026,
+      "value": 240.0545833333
+    },
+    {
+      "day_of_year": 337,
+      "year": 2026,
+      "value": 560.3745833333
+    },
+    {
+      "day_of_year": 338,
+      "year": 2026,
+      "value": 489.0675
+    },
+    {
+      "day_of_year": 339,
+      "year": 2026,
+      "value": 272.0404166667
+    },
+    {
+      "day_of_year": 340,
+      "year": 2026,
+      "value": 259.6570833333
+    },
+    {
+      "day_of_year": 341,
+      "year": 2026,
+      "value": 350.1816666667
+    },
+    {
+      "day_of_year": 342,
+      "year": 2026,
+      "value": 263.3495833333
+    },
+    {
+      "day_of_year": 343,
+      "year": 2026,
+      "value": 194.7170833333
+    },
+    {
+      "day_of_year": 344,
+      "year": 2026,
+      "value": 179.00375
+    },
+    {
+      "day_of_year": 345,
+      "year": 2026,
+      "value": 179.5470833333
+    },
+    {
+      "day_of_year": 346,
+      "year": 2026,
+      "value": 186.68125
+    },
+    {
+      "day_of_year": 347,
+      "year": 2026,
+      "value": 146.6408333333
+    },
+    {
+      "day_of_year": 348,
+      "year": 2026,
+      "value": 198.5475
+    },
+    {
+      "day_of_year": 349,
+      "year": 2026,
+      "value": 164.4058333333
+    },
+    {
+      "day_of_year": 350,
+      "year": 2026,
+      "value": 149.3933333333
+    },
+    {
+      "day_of_year": 351,
+      "year": 2026,
+      "value": 174.7041666667
+    },
+    {
+      "day_of_year": 352,
+      "year": 2026,
+      "value": 161.8334782609
+    },
+    {
+      "day_of_year": 353,
+      "year": 2026,
+      "value": 156.67
+    },
+    {
+      "day_of_year": 354,
+      "year": 2026,
+      "value": 163.3945454545
     }
   ]
 }
