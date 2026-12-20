@@ -40,6 +40,7 @@ def compute_capture_prices(
     work = (
         df[["timestamp_utc"] + required]
         .copy()
+        .assign(timestamp_utc=lambda x: pd.to_datetime(x["timestamp_utc"], utc=True))
         .set_index("timestamp_utc")
         .sort_index()
     )
