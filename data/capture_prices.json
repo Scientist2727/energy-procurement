@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T10:21:50.047585+00:00",
+    "last_updated": "2026-12-20T16:52:50.324451+00:00",
     "source": "SMARD.de",
     "units": "EUR/MWh, %",
     "description": "Monthly volume-weighted capture prices for solar, wind onshore, wind offshore, and combined renewables; includes baseload reference and capture rate."

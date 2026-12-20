@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T10:21:50.130139+00:00",
+    "last_updated": "2026-12-20T16:52:50.392060+00:00",
     "source": "SMARD.de",
     "units": "MW (hourly average)",
     "description": "Hourly average electricity generation by technology for DE-LU, last 90 days."
