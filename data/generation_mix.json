@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-20T16:52:50.339719+00:00",
+    "last_updated": "2026-12-21T03:32:35.866899+00:00",
     "source": "SMARD.de",
     "units": "MW (daily average)",
     "description": "Daily average electricity generation by technology for DE-LU."
@@ -42050,17 +42050,31 @@
     },
     {
       "date": "2026-12-20",
-      "solar_generation_mw": 602.4,
-      "wind_offshore_generation_mw": 2003.1,
-      "wind_onshore_generation_mw": 12165.0,
-      "biomass_generation_mw": 4410.2,
-      "hydro_generation_mw": 1101.6,
-      "other_renewable_generation_mw": 94.8,
+      "solar_generation_mw": 1083.0,
+      "wind_offshore_generation_mw": 1056.1,
+      "wind_onshore_generation_mw": 7877.0,
+      "biomass_generation_mw": 4442.6,
+      "hydro_generation_mw": 1139.9,
+      "other_renewable_generation_mw": 94.7,
       "nuclear_generation_mw": null,
-      "lignite_generation_mw": 7892.7,
-      "hard_coal_generation_mw": 5770.8,
-      "natural_gas_generation_mw": 8067.3,
-      "other_conventional_generation_mw": 1953.1
+      "lignite_generation_mw": 8256.4,
+      "hard_coal_generation_mw": 5814.1,
+      "natural_gas_generation_mw": 11558.6,
+      "other_conventional_generation_mw": 1967.4
+    },
+    {
+      "date": "2026-12-21",
+      "solar_generation_mw": 0.0,
+      "wind_offshore_generation_mw": 49.1,
+      "wind_onshore_generation_mw": 5157.0,
+      "biomass_generation_mw": 4132.3,
+      "hydro_generation_mw": 1193.0,
+      "other_renewable_generation_mw": 93.4,
+      "nuclear_generation_mw": null,
+      "lignite_generation_mw": 8880.1,
+      "hard_coal_generation_mw": 5526.9,
+      "natural_gas_generation_mw": 13762.4,
+      "other_conventional_generation_mw": 1676.8
     }
   ]
 }
