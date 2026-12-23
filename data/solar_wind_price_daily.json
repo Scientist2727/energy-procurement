@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-22T18:48:12.758891+00:00",
+    "last_updated": "2026-12-23T04:22:10.304851+00:00",
     "source": "SMARD.de",
     "units": "MW, EUR/MWh",
     "description": "Daily avg solar & wind generation, DA spot price, and net exports (generation \u2212 load) for DE-LU, full history."
