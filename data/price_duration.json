@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-23T04:22:10.337588+00:00",
+    "last_updated": "2026-12-23T18:42:39.823654+00:00",
     "source": "SMARD.de",
     "units": "EUR/MWh",
     "description": "Hourly DA prices ranked descending per calendar year, sampled at 200 percentile points."
@@ -4039,7 +4039,7 @@
     {
       "year": 2026,
       "pct": 1.0,
-      "price_eur_mwh": 381.93
+      "price_eur_mwh": 381.5
     },
     {
       "year": 2026,
@@ -4049,7 +4049,7 @@
     {
       "year": 2026,
       "pct": 2.0,
-      "price_eur_mwh": 324.38
+      "price_eur_mwh": 324.12
     },
     {
       "year": 2026,
@@ -4064,12 +4064,12 @@
     {
       "year": 2026,
       "pct": 3.5,
-      "price_eur_mwh": 292.89
+      "price_eur_mwh": 292.74
     },
     {
       "year": 2026,
       "pct": 4.0,
-      "price_eur_mwh": 281.0
+      "price_eur_mwh": 280.94
     },
     {
       "year": 2026,
@@ -4079,47 +4079,47 @@
     {
       "year": 2026,
       "pct": 5.0,
-      "price_eur_mwh": 262.78
+      "price_eur_mwh": 262.6
     },
     {
       "year": 2026,
       "pct": 5.5,
-      "price_eur_mwh": 256.84
+      "price_eur_mwh": 256.53
     },
     {
       "year": 2026,
       "pct": 6.0,
-      "price_eur_mwh": 252.39
+      "price_eur_mwh": 252.17
     },
     {
       "year": 2026,
       "pct": 6.5,
-      "price_eur_mwh": 248.09
+      "price_eur_mwh": 248.05
     },
     {
       "year": 2026,
       "pct": 7.0,
-      "price_eur_mwh": 244.4
+      "price_eur_mwh": 244.27
     },
     {
       "year": 2026,
       "pct": 7.5,
-      "price_eur_mwh": 241.48
+      "price_eur_mwh": 241.1
     },
     {
       "year": 2026,
       "pct": 8.0,
-      "price_eur_mwh": 237.45
+      "price_eur_mwh": 237.39
     },
     {
       "year": 2026,
       "pct": 8.5,
-      "price_eur_mwh": 234.79
+      "price_eur_mwh": 234.39
     },
     {
       "year": 2026,
       "pct": 9.0,
-      "price_eur_mwh": 231.42
+      "price_eur_mwh": 231.26
     },
     {
       "year": 2026,
@@ -4129,132 +4129,132 @@
     {
       "year": 2026,
       "pct": 10.0,
-      "price_eur_mwh": 226.17
+      "price_eur_mwh": 226.08
     },
     {
       "year": 2026,
       "pct": 10.5,
-      "price_eur_mwh": 224.37
+      "price_eur_mwh": 224.2
     },
     {
       "year": 2026,
       "pct": 11.0,
-      "price_eur_mwh": 221.67
+      "price_eur_mwh": 221.57
     },
     {
       "year": 2026,
       "pct": 11.5,
-      "price_eur_mwh": 218.22
+      "price_eur_mwh": 217.97
     },
     {
       "year": 2026,
       "pct": 12.0,
-      "price_eur_mwh": 215.43
+      "price_eur_mwh": 215.19
     },
     {
       "year": 2026,
       "pct": 12.5,
-      "price_eur_mwh": 213.01
+      "price_eur_mwh": 212.96
     },
     {
       "year": 2026,
       "pct": 13.0,
-      "price_eur_mwh": 210.75
+      "price_eur_mwh": 210.6
     },
     {
       "year": 2026,
       "pct": 13.5,
-      "price_eur_mwh": 208.89
+      "price_eur_mwh": 208.75
     },
     {
       "year": 2026,
       "pct": 14.0,
-      "price_eur_mwh": 206.69
+      "price_eur_mwh": 206.53
     },
     {
       "year": 2026,
       "pct": 14.5,
-      "price_eur_mwh": 204.92
+      "price_eur_mwh": 204.7
     },
     {
       "year": 2026,
       "pct": 15.0,
-      "price_eur_mwh": 202.29
+      "price_eur_mwh": 202.12
     },
     {
       "year": 2026,
       "pct": 15.5,
-      "price_eur_mwh": 200.06
+      "price_eur_mwh": 200.04
     },
     {
       "year": 2026,
       "pct": 16.0,
-      "price_eur_mwh": 198.89
+      "price_eur_mwh": 198.8
     },
     {
       "year": 2026,
       "pct": 16.5,
-      "price_eur_mwh": 196.97
+      "price_eur_mwh": 196.94
     },
     {
       "year": 2026,
       "pct": 17.0,
-      "price_eur_mwh": 194.97
+      "price_eur_mwh": 194.89
     },
     {
       "year": 2026,
       "pct": 17.5,
-      "price_eur_mwh": 193.33
+      "price_eur_mwh": 192.93
     },
     {
       "year": 2026,
       "pct": 18.0,
-      "price_eur_mwh": 191.08
+      "price_eur_mwh": 190.95
     },
     {
       "year": 2026,
       "pct": 18.5,
-      "price_eur_mwh": 189.34
+      "price_eur_mwh": 189.27
     },
     {
       "year": 2026,
       "pct": 19.0,
-      "price_eur_mwh": 187.89
+      "price_eur_mwh": 187.88
     },
     {
       "year": 2026,
       "pct": 19.5,
-      "price_eur_mwh": 186.32
+      "price_eur_mwh": 186.19
     },
     {
       "year": 2026,
       "pct": 20.0,
-      "price_eur_mwh": 184.57
+      "price_eur_mwh": 184.31
     },
     {
       "year": 2026,
       "pct": 20.5,
-      "price_eur_mwh": 183.11
+      "price_eur_mwh": 183.0
     },
     {
       "year": 2026,
       "pct": 21.0,
-      "price_eur_mwh": 181.58
+      "price_eur_mwh": 181.6
     },
     {
       "year": 2026,
       "pct": 21.5,
-      "price_eur_mwh": 180.38
+      "price_eur_mwh": 180.51
     },
     {
       "year": 2026,
       "pct": 22.0,
-      "price_eur_mwh": 179.0
+      "price_eur_mwh": 179.08
     },
     {
       "year": 2026,
       "pct": 22.5,
-      "price_eur_mwh": 177.7
+      "price_eur_mwh": 177.87
     },
     {
       "year": 2026,
@@ -4264,677 +4264,677 @@
     {
       "year": 2026,
       "pct": 23.5,
-      "price_eur_mwh": 174.89
+      "price_eur_mwh": 174.95
     },
     {
       "year": 2026,
       "pct": 24.0,
-      "price_eur_mwh": 173.62
+      "price_eur_mwh": 173.63
     },
     {
       "year": 2026,
       "pct": 24.5,
-      "price_eur_mwh": 172.23
+      "price_eur_mwh": 172.27
     },
     {
       "year": 2026,
       "pct": 25.0,
-      "price_eur_mwh": 171.06
+      "price_eur_mwh": 171.11
     },
     {
       "year": 2026,
       "pct": 25.5,
-      "price_eur_mwh": 170.01
+      "price_eur_mwh": 170.07
     },
     {
       "year": 2026,
       "pct": 26.0,
-      "price_eur_mwh": 169.08
+      "price_eur_mwh": 169.14
     },
     {
       "year": 2026,
       "pct": 26.5,
-      "price_eur_mwh": 167.87
+      "price_eur_mwh": 167.98
     },
     {
       "year": 2026,
       "pct": 27.0,
-      "price_eur_mwh": 166.5
+      "price_eur_mwh": 166.62
     },
     {
       "year": 2026,
       "pct": 27.5,
-      "price_eur_mwh": 165.33
+      "price_eur_mwh": 165.49
     },
     {
       "year": 2026,
       "pct": 28.0,
-      "price_eur_mwh": 164.16
+      "price_eur_mwh": 164.24
     },
     {
       "year": 2026,
       "pct": 28.5,
-      "price_eur_mwh": 162.68
+      "price_eur_mwh": 162.97
     },
     {
       "year": 2026,
       "pct": 29.0,
-      "price_eur_mwh": 161.43
+      "price_eur_mwh": 161.49
     },
     {
       "year": 2026,
       "pct": 29.5,
-      "price_eur_mwh": 160.37
+      "price_eur_mwh": 160.49
     },
     {
       "year": 2026,
       "pct": 30.0,
-      "price_eur_mwh": 159.43
+      "price_eur_mwh": 159.55
     },
     {
       "year": 2026,
       "pct": 30.5,
-      "price_eur_mwh": 158.37
+      "price_eur_mwh": 158.51
     },
     {
       "year": 2026,
       "pct": 31.0,
-      "price_eur_mwh": 157.11
+      "price_eur_mwh": 157.24
     },
     {
       "year": 2026,
       "pct": 31.5,
-      "price_eur_mwh": 156.26
+      "price_eur_mwh": 156.42
     },
     {
       "year": 2026,
       "pct": 32.0,
-      "price_eur_mwh": 155.13
+      "price_eur_mwh": 155.19
     },
     {
       "year": 2026,
       "pct": 32.5,
-      "price_eur_mwh": 154.29
+      "price_eur_mwh": 154.44
     },
     {
       "year": 2026,
       "pct": 33.0,
-      "price_eur_mwh": 153.2
+      "price_eur_mwh": 153.5
     },
     {
       "year": 2026,
       "pct": 33.5,
-      "price_eur_mwh": 152.33
+      "price_eur_mwh": 152.43
     },
     {
       "year": 2026,
       "pct": 34.0,
-      "price_eur_mwh": 151.49
+      "price_eur_mwh": 151.72
     },
     {
       "year": 2026,
       "pct": 34.5,
-      "price_eur_mwh": 150.5
+      "price_eur_mwh": 150.76
     },
     {
       "year": 2026,
       "pct": 35.0,
-      "price_eur_mwh": 149.58
+      "price_eur_mwh": 149.75
     },
     {
       "year": 2026,
       "pct": 35.5,
-      "price_eur_mwh": 148.61
+      "price_eur_mwh": 148.99
     },
     {
       "year": 2026,
       "pct": 36.0,
-      "price_eur_mwh": 147.97
+      "price_eur_mwh": 148.13
     },
     {
       "year": 2026,
       "pct": 36.5,
-      "price_eur_mwh": 146.78
+      "price_eur_mwh": 147.04
     },
     {
       "year": 2026,
       "pct": 37.0,
-      "price_eur_mwh": 145.93
+      "price_eur_mwh": 146.11
     },
     {
       "year": 2026,
       "pct": 37.5,
-      "price_eur_mwh": 145.19
+      "price_eur_mwh": 145.39
     },
     {
       "year": 2026,
       "pct": 38.0,
-      "price_eur_mwh": 144.42
+      "price_eur_mwh": 144.57
     },
     {
       "year": 2026,
       "pct": 38.5,
-      "price_eur_mwh": 143.61
+      "price_eur_mwh": 143.9
     },
     {
       "year": 2026,
       "pct": 39.0,
-      "price_eur_mwh": 142.89
+      "price_eur_mwh": 143.07
     },
     {
       "year": 2026,
       "pct": 39.5,
-      "price_eur_mwh": 141.94
+      "price_eur_mwh": 142.2
     },
     {
       "year": 2026,
       "pct": 40.0,
-      "price_eur_mwh": 140.87
+      "price_eur_mwh": 141.11
     },
     {
       "year": 2026,
       "pct": 40.5,
-      "price_eur_mwh": 140.01
+      "price_eur_mwh": 140.3
     },
     {
       "year": 2026,
       "pct": 41.0,
-      "price_eur_mwh": 139.22
+      "price_eur_mwh": 139.39
     },
     {
       "year": 2026,
       "pct": 41.5,
-      "price_eur_mwh": 138.6
+      "price_eur_mwh": 138.79
     },
     {
       "year": 2026,
       "pct": 42.0,
-      "price_eur_mwh": 137.92
+      "price_eur_mwh": 138.06
     },
     {
       "year": 2026,
       "pct": 42.5,
-      "price_eur_mwh": 137.17
+      "price_eur_mwh": 137.31
     },
     {
       "year": 2026,
       "pct": 43.0,
-      "price_eur_mwh": 136.52
+      "price_eur_mwh": 136.72
     },
     {
       "year": 2026,
       "pct": 43.5,
-      "price_eur_mwh": 135.75
+      "price_eur_mwh": 136.02
     },
     {
       "year": 2026,
       "pct": 44.0,
-      "price_eur_mwh": 135.17
+      "price_eur_mwh": 135.34
     },
     {
       "year": 2026,
       "pct": 44.5,
-      "price_eur_mwh": 134.39
+      "price_eur_mwh": 134.79
     },
     {
       "year": 2026,
       "pct": 45.0,
-      "price_eur_mwh": 133.57
+      "price_eur_mwh": 133.9
     },
     {
       "year": 2026,
       "pct": 45.5,
-      "price_eur_mwh": 132.39
+      "price_eur_mwh": 132.7
     },
     {
       "year": 2026,
       "pct": 46.0,
-      "price_eur_mwh": 131.78
+      "price_eur_mwh": 131.9
     },
     {
       "year": 2026,
       "pct": 46.5,
-      "price_eur_mwh": 131.03
+      "price_eur_mwh": 131.15
     },
     {
       "year": 2026,
       "pct": 47.0,
-      "price_eur_mwh": 130.33
+      "price_eur_mwh": 130.44
     },
     {
       "year": 2026,
       "pct": 47.5,
-      "price_eur_mwh": 129.61
+      "price_eur_mwh": 129.84
     },
     {
       "year": 2026,
       "pct": 48.0,
-      "price_eur_mwh": 128.88
+      "price_eur_mwh": 129.01
     },
     {
       "year": 2026,
       "pct": 48.5,
-      "price_eur_mwh": 127.98
+      "price_eur_mwh": 128.2
     },
     {
       "year": 2026,
       "pct": 49.0,
-      "price_eur_mwh": 127.34
+      "price_eur_mwh": 127.45
     },
     {
       "year": 2026,
       "pct": 49.5,
-      "price_eur_mwh": 126.65
+      "price_eur_mwh": 126.93
     },
     {
       "year": 2026,
       "pct": 50.0,
-      "price_eur_mwh": 125.99
+      "price_eur_mwh": 126.1
     },
     {
       "year": 2026,
       "pct": 50.5,
-      "price_eur_mwh": 125.41
+      "price_eur_mwh": 125.59
     },
     {
       "year": 2026,
       "pct": 51.0,
-      "price_eur_mwh": 124.74
+      "price_eur_mwh": 124.96
     },
     {
       "year": 2026,
       "pct": 51.5,
-      "price_eur_mwh": 123.85
+      "price_eur_mwh": 124.02
     },
     {
       "year": 2026,
       "pct": 52.0,
-      "price_eur_mwh": 122.94
+      "price_eur_mwh": 123.14
     },
     {
       "year": 2026,
       "pct": 52.5,
-      "price_eur_mwh": 122.0
+      "price_eur_mwh": 122.18
     },
     {
       "year": 2026,
       "pct": 53.0,
-      "price_eur_mwh": 121.29
+      "price_eur_mwh": 121.55
     },
     {
       "year": 2026,
       "pct": 53.5,
-      "price_eur_mwh": 120.63
+      "price_eur_mwh": 120.77
     },
     {
       "year": 2026,
       "pct": 54.0,
-      "price_eur_mwh": 119.72
+      "price_eur_mwh": 119.85
     },
     {
       "year": 2026,
       "pct": 54.5,
-      "price_eur_mwh": 119.05
+      "price_eur_mwh": 119.26
     },
     {
       "year": 2026,
       "pct": 55.0,
-      "price_eur_mwh": 118.25
+      "price_eur_mwh": 118.55
     },
     {
       "year": 2026,
       "pct": 55.5,
-      "price_eur_mwh": 117.63
+      "price_eur_mwh": 117.72
     },
     {
       "year": 2026,
       "pct": 56.0,
-      "price_eur_mwh": 116.76
+      "price_eur_mwh": 116.98
     },
     {
       "year": 2026,
       "pct": 56.5,
-      "price_eur_mwh": 116.03
+      "price_eur_mwh": 116.2
     },
     {
       "year": 2026,
       "pct": 57.0,
-      "price_eur_mwh": 115.5
+      "price_eur_mwh": 115.62
     },
     {
       "year": 2026,
       "pct": 57.5,
-      "price_eur_mwh": 114.87
+      "price_eur_mwh": 114.99
     },
     {
       "year": 2026,
       "pct": 58.0,
-      "price_eur_mwh": 114.19
+      "price_eur_mwh": 114.32
     },
     {
       "year": 2026,
       "pct": 58.5,
-      "price_eur_mwh": 113.67
+      "price_eur_mwh": 113.82
     },
     {
       "year": 2026,
       "pct": 59.0,
-      "price_eur_mwh": 112.99
+      "price_eur_mwh": 113.17
     },
     {
       "year": 2026,
       "pct": 59.5,
-      "price_eur_mwh": 112.1
+      "price_eur_mwh": 112.26
     },
     {
       "year": 2026,
       "pct": 60.0,
-      "price_eur_mwh": 111.3
+      "price_eur_mwh": 111.44
     },
     {
       "year": 2026,
       "pct": 60.5,
-      "price_eur_mwh": 110.79
+      "price_eur_mwh": 110.89
     },
     {
       "year": 2026,
       "pct": 61.0,
-      "price_eur_mwh": 110.02
+      "price_eur_mwh": 110.18
     },
     {
       "year": 2026,
       "pct": 61.5,
-      "price_eur_mwh": 109.46
+      "price_eur_mwh": 109.6
     },
     {
       "year": 2026,
       "pct": 62.0,
-      "price_eur_mwh": 108.92
+      "price_eur_mwh": 109.07
     },
     {
       "year": 2026,
       "pct": 62.5,
-      "price_eur_mwh": 108.17
+      "price_eur_mwh": 108.32
     },
     {
       "year": 2026,
       "pct": 63.0,
-      "price_eur_mwh": 107.45
+      "price_eur_mwh": 107.63
     },
     {
       "year": 2026,
       "pct": 63.5,
-      "price_eur_mwh": 106.69
+      "price_eur_mwh": 107.01
     },
     {
       "year": 2026,
       "pct": 64.0,
-      "price_eur_mwh": 105.9
+      "price_eur_mwh": 106.01
     },
     {
       "year": 2026,
       "pct": 64.5,
-      "price_eur_mwh": 105.12
+      "price_eur_mwh": 105.26
     },
     {
       "year": 2026,
       "pct": 65.0,
-      "price_eur_mwh": 104.47
+      "price_eur_mwh": 104.61
     },
     {
       "year": 2026,
       "pct": 65.5,
-      "price_eur_mwh": 103.89
+      "price_eur_mwh": 104.0
     },
     {
       "year": 2026,
       "pct": 66.0,
-      "price_eur_mwh": 103.03
+      "price_eur_mwh": 103.32
     },
     {
       "year": 2026,
       "pct": 66.5,
-      "price_eur_mwh": 102.34
+      "price_eur_mwh": 102.44
     },
     {
       "year": 2026,
       "pct": 67.0,
-      "price_eur_mwh": 101.8
+      "price_eur_mwh": 101.88
     },
     {
       "year": 2026,
       "pct": 67.5,
-      "price_eur_mwh": 101.28
+      "price_eur_mwh": 101.4
     },
     {
       "year": 2026,
       "pct": 68.0,
-      "price_eur_mwh": 100.85
+      "price_eur_mwh": 100.9
     },
     {
       "year": 2026,
       "pct": 68.5,
-      "price_eur_mwh": 100.21
+      "price_eur_mwh": 100.39
     },
     {
       "year": 2026,
       "pct": 69.0,
-      "price_eur_mwh": 99.8
+      "price_eur_mwh": 99.94
     },
     {
       "year": 2026,
       "pct": 69.5,
-      "price_eur_mwh": 99.13
+      "price_eur_mwh": 99.26
     },
     {
       "year": 2026,
       "pct": 70.0,
-      "price_eur_mwh": 98.43
+      "price_eur_mwh": 98.6
     },
     {
       "year": 2026,
       "pct": 70.5,
-      "price_eur_mwh": 97.63
+      "price_eur_mwh": 97.85
     },
     {
       "year": 2026,
       "pct": 71.0,
-      "price_eur_mwh": 97.0
+      "price_eur_mwh": 97.09
     },
     {
       "year": 2026,
       "pct": 71.5,
-      "price_eur_mwh": 96.34
+      "price_eur_mwh": 96.43
     },
     {
       "year": 2026,
       "pct": 72.0,
-      "price_eur_mwh": 95.63
+      "price_eur_mwh": 95.77
     },
     {
       "year": 2026,
       "pct": 72.5,
-      "price_eur_mwh": 95.0
+      "price_eur_mwh": 95.07
     },
     {
       "year": 2026,
       "pct": 73.0,
-      "price_eur_mwh": 94.08
+      "price_eur_mwh": 94.17
     },
     {
       "year": 2026,
       "pct": 73.5,
-      "price_eur_mwh": 93.24
+      "price_eur_mwh": 93.31
     },
     {
       "year": 2026,
       "pct": 74.0,
-      "price_eur_mwh": 92.37
+      "price_eur_mwh": 92.53
     },
     {
       "year": 2026,
       "pct": 74.5,
-      "price_eur_mwh": 91.44
+      "price_eur_mwh": 91.63
     },
     {
       "year": 2026,
       "pct": 75.0,
-      "price_eur_mwh": 90.51
+      "price_eur_mwh": 90.71
     },
     {
       "year": 2026,
       "pct": 75.5,
-      "price_eur_mwh": 89.47
+      "price_eur_mwh": 89.61
     },
     {
       "year": 2026,
       "pct": 76.0,
-      "price_eur_mwh": 88.57
+      "price_eur_mwh": 88.71
     },
     {
       "year": 2026,
       "pct": 76.5,
-      "price_eur_mwh": 87.4
+      "price_eur_mwh": 87.48
     },
     {
       "year": 2026,
       "pct": 77.0,
-      "price_eur_mwh": 86.31
+      "price_eur_mwh": 86.48
     },
     {
       "year": 2026,
       "pct": 77.5,
-      "price_eur_mwh": 85.15
+      "price_eur_mwh": 85.26
     },
     {
       "year": 2026,
       "pct": 78.0,
-      "price_eur_mwh": 84.12
+      "price_eur_mwh": 84.22
     },
     {
       "year": 2026,
       "pct": 78.5,
-      "price_eur_mwh": 82.85
+      "price_eur_mwh": 83.01
     },
     {
       "year": 2026,
       "pct": 79.0,
-      "price_eur_mwh": 81.46
+      "price_eur_mwh": 81.65
     },
     {
       "year": 2026,
       "pct": 79.5,
-      "price_eur_mwh": 80.26
+      "price_eur_mwh": 80.42
     },
     {
       "year": 2026,
       "pct": 80.0,
-      "price_eur_mwh": 78.67
+      "price_eur_mwh": 78.87
     },
     {
       "year": 2026,
       "pct": 80.5,
-      "price_eur_mwh": 76.29
+      "price_eur_mwh": 76.47
     },
     {
       "year": 2026,
       "pct": 81.0,
-      "price_eur_mwh": 74.51
+      "price_eur_mwh": 74.72
     },
     {
       "year": 2026,
       "pct": 81.5,
-      "price_eur_mwh": 72.5
+      "price_eur_mwh": 72.68
     },
     {
       "year": 2026,
       "pct": 82.0,
-      "price_eur_mwh": 70.64
+      "price_eur_mwh": 70.82
     },
     {
       "year": 2026,
       "pct": 82.5,
-      "price_eur_mwh": 68.3
+      "price_eur_mwh": 68.52
     },
     {
       "year": 2026,
       "pct": 83.0,
-      "price_eur_mwh": 66.58
+      "price_eur_mwh": 66.71
     },
     {
       "year": 2026,
       "pct": 83.5,
-      "price_eur_mwh": 64.42
+      "price_eur_mwh": 64.54
     },
     {
       "year": 2026,
       "pct": 84.0,
-      "price_eur_mwh": 62.43
+      "price_eur_mwh": 62.55
     },
     {
       "year": 2026,
       "pct": 84.5,
-      "price_eur_mwh": 59.23
+      "price_eur_mwh": 59.65
     },
     {
       "year": 2026,
       "pct": 85.0,
-      "price_eur_mwh": 56.05
+      "price_eur_mwh": 56.29
     },
     {
       "year": 2026,
       "pct": 85.5,
-      "price_eur_mwh": 52.54
+      "price_eur_mwh": 52.96
     },
     {
       "year": 2026,
       "pct": 86.0,
-      "price_eur_mwh": 48.95
+      "price_eur_mwh": 49.44
     },
     {
       "year": 2026,
       "pct": 86.5,
-      "price_eur_mwh": 45.09
+      "price_eur_mwh": 45.21
     },
     {
       "year": 2026,
       "pct": 87.0,
-      "price_eur_mwh": 42.6
+      "price_eur_mwh": 42.75
     },
     {
       "year": 2026,
       "pct": 87.5,
-      "price_eur_mwh": 38.43
+      "price_eur_mwh": 38.83
     },
     {
       "year": 2026,
       "pct": 88.0,
-      "price_eur_mwh": 34.08
+      "price_eur_mwh": 34.17
     },
     {
       "year": 2026,
       "pct": 88.5,
-      "price_eur_mwh": 30.21
+      "price_eur_mwh": 30.28
     },
     {
       "year": 2026,
       "pct": 89.0,
-      "price_eur_mwh": 24.58
+      "price_eur_mwh": 25.0
     },
     {
       "year": 2026,
       "pct": 89.5,
-      "price_eur_mwh": 20.06
+      "price_eur_mwh": 20.45
     },
     {
       "year": 2026,
       "pct": 90.0,
-      "price_eur_mwh": 17.24
+      "price_eur_mwh": 17.37
     },
     {
       "year": 2026,
       "pct": 90.5,
-      "price_eur_mwh": 13.74
+      "price_eur_mwh": 14.14
     },
     {
       "year": 2026,
@@ -4944,27 +4944,27 @@
     {
       "year": 2026,
       "pct": 91.5,
-      "price_eur_mwh": 7.55
+      "price_eur_mwh": 7.63
     },
     {
       "year": 2026,
       "pct": 92.0,
-      "price_eur_mwh": 4.92
+      "price_eur_mwh": 5.0
     },
     {
       "year": 2026,
       "pct": 92.5,
-      "price_eur_mwh": 3.12
+      "price_eur_mwh": 3.16
     },
     {
       "year": 2026,
       "pct": 93.0,
-      "price_eur_mwh": 1.4
+      "price_eur_mwh": 1.46
     },
     {
       "year": 2026,
       "pct": 93.5,
-      "price_eur_mwh": 0.54
+      "price_eur_mwh": 0.56
     },
     {
       "year": 2026,
@@ -4989,17 +4989,17 @@
     {
       "year": 2026,
       "pct": 96.0,
-      "price_eur_mwh": -0.13
+      "price_eur_mwh": -0.12
     },
     {
       "year": 2026,
       "pct": 96.5,
-      "price_eur_mwh": -0.67
+      "price_eur_mwh": -0.66
     },
     {
       "year": 2026,
       "pct": 97.0,
-      "price_eur_mwh": -1.2
+      "price_eur_mwh": -1.18
     },
     {
       "year": 2026,
@@ -5009,7 +5009,7 @@
     {
       "year": 2026,
       "pct": 98.0,
-      "price_eur_mwh": -3.35
+      "price_eur_mwh": -3.1
     },
     {
       "year": 2026,
@@ -5019,7 +5019,7 @@
     {
       "year": 2026,
       "pct": 99.0,
-      "price_eur_mwh": -16.56
+      "price_eur_mwh": -16.25
     },
     {
       "year": 2026,

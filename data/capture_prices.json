@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-23T04:22:10.211553+00:00",
+    "last_updated": "2026-12-23T18:42:39.677831+00:00",
     "source": "SMARD.de",
     "units": "EUR/MWh, %",
     "description": "Monthly volume-weighted capture prices for solar, wind onshore, wind offshore, and combined renewables; includes baseload reference and capture rate."
@@ -2781,30 +2781,30 @@
     {
       "period": "2026-12-31T00:00:00.000Z",
       "asset": "solar",
-      "capture_price_eur_mwh": 246.5257920498,
-      "baseload_eur_mwh": 236.220240481,
-      "capture_rate_pct": 104.3626877815
+      "capture_price_eur_mwh": 243.4808203938,
+      "baseload_eur_mwh": 232.8775908222,
+      "capture_rate_pct": 104.5531343459
     },
     {
       "period": "2026-12-31T00:00:00.000Z",
       "asset": "wind_onshore",
-      "capture_price_eur_mwh": 187.3672834476,
-      "baseload_eur_mwh": 236.220240481,
-      "capture_rate_pct": 79.3188945478
+      "capture_price_eur_mwh": 185.8547953984,
+      "baseload_eur_mwh": 232.8775908222,
+      "capture_rate_pct": 79.8079346073
     },
     {
       "period": "2026-12-31T00:00:00.000Z",
       "asset": "wind_offshore",
-      "capture_price_eur_mwh": 195.225564821,
-      "baseload_eur_mwh": 236.220240481,
-      "capture_rate_pct": 82.6455702625
+      "capture_price_eur_mwh": 193.3062665576,
+      "baseload_eur_mwh": 232.8775908222,
+      "capture_rate_pct": 83.0076719169
     },
     {
       "period": "2026-12-31T00:00:00.000Z",
       "asset": "combined_renewables",
-      "capture_price_eur_mwh": 193.3656609813,
-      "baseload_eur_mwh": 236.220240481,
-      "capture_rate_pct": 81.8582101972
+      "capture_price_eur_mwh": 191.6084948472,
+      "baseload_eur_mwh": 232.8775908222,
+      "capture_rate_pct": 82.2786315209
     }
   ]
 }
