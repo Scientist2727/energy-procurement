@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-24T04:30:00.454042+00:00",
+    "last_updated": "2026-12-24T18:21:09.279245+00:00",
     "source": "SMARD.de",
     "units": "MW, EUR/MWh",
     "description": "Daily avg solar & wind generation, DA spot price, and net exports (generation \u2212 load) for DE-LU, full history."
@@ -24056,11 +24056,19 @@
     },
     {
       "date": "2026-12-23",
-      "solar_mw": 1428.5,
-      "wind_onshore_mw": 18548.8,
-      "wind_offshore_mw": 4959.9,
-      "price_eur_mwh": 158.17,
-      "net_exports_mw": -1829.7
+      "solar_mw": 1130.9,
+      "wind_onshore_mw": 23428.1,
+      "wind_offshore_mw": 5305.5,
+      "price_eur_mwh": 139.83,
+      "net_exports_mw": 2106.3
+    },
+    {
+      "date": "2026-12-24",
+      "solar_mw": 1067.7,
+      "wind_onshore_mw": 38216.3,
+      "wind_offshore_mw": 4841.7,
+      "price_eur_mwh": 73.92,
+      "net_exports_mw": 13920.9
     }
   ]
 }
