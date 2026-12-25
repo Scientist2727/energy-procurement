@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-25T04:08:47.405633+00:00",
+    "last_updated": "2026-12-25T18:22:15.572114+00:00",
     "source": "SMARD.de",
     "units": "EUR/MWh",
     "description": "DA spot price daily averages reshaped by day-of-year for the last 5 years."
@@ -9099,7 +9099,12 @@
     {
       "day_of_year": 358,
       "year": 2026,
-      "value": 73.9168421053
+      "value": 86.4333333333
+    },
+    {
+      "day_of_year": 359,
+      "year": 2026,
+      "value": 133.6794736842
     }
   ]
 }
