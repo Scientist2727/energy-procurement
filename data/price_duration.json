@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-24T18:21:09.325488+00:00",
+    "last_updated": "2026-12-25T04:08:47.512554+00:00",
     "source": "SMARD.de",
     "units": "EUR/MWh",
     "description": "Hourly DA prices ranked descending per calendar year, sampled at 200 percentile points."
