@@ -1,195 +1,11 @@
 {
   "meta": {
-    "last_updated": "2026-12-26T04:06:46.885926+00:00",
+    "last_updated": "2026-12-26T17:22:41.299282+00:00",
     "source": "SMARD.de",
     "units": "MW, EUR/MWh",
     "description": "Hourly solar & wind generation, DA spot price, and net exports (generation \u2212 load) for DE-LU, last 90 days."
   },
   "data": [
-    {
-      "date": "2026-09-26T18:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 2616.7,
-      "wind_offshore_mw": 26.7,
-      "price_eur_mwh": 226.36,
-      "net_exports_mw": -11313.4
-    },
-    {
-      "date": "2026-09-26T19:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 3753.4,
-      "wind_offshore_mw": 14.6,
-      "price_eur_mwh": 208.49,
-      "net_exports_mw": -10355.1
-    },
-    {
-      "date": "2026-09-26T20:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 4673.2,
-      "wind_offshore_mw": 13.7,
-      "price_eur_mwh": 199.31,
-      "net_exports_mw": -9388.4
-    },
-    {
-      "date": "2026-09-26T21:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 5577.4,
-      "wind_offshore_mw": 8.9,
-      "price_eur_mwh": 186.0,
-      "net_exports_mw": -8286.0
-    },
-    {
-      "date": "2026-09-26T22:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 6261.1,
-      "wind_offshore_mw": 15.9,
-      "price_eur_mwh": 183.22,
-      "net_exports_mw": -7236.8
-    },
-    {
-      "date": "2026-09-26T23:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 7241.8,
-      "wind_offshore_mw": 38.7,
-      "price_eur_mwh": 178.27,
-      "net_exports_mw": -6059.9
-    },
-    {
-      "date": "2026-09-27T00:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 8399.5,
-      "wind_offshore_mw": 193.4,
-      "price_eur_mwh": 171.34,
-      "net_exports_mw": -4847.5
-    },
-    {
-      "date": "2026-09-27T01:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 9505.9,
-      "wind_offshore_mw": 556.8,
-      "price_eur_mwh": 166.43,
-      "net_exports_mw": -4629.4
-    },
-    {
-      "date": "2026-09-27T02:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 9505.9,
-      "wind_offshore_mw": 556.8,
-      "price_eur_mwh": 161.57,
-      "net_exports_mw": -4629.4
-    },
-    {
-      "date": "2026-09-27T03:00",
-      "solar_mw": 0.0,
-      "wind_onshore_mw": 9505.9,
-      "wind_offshore_mw": 556.8,
-      "price_eur_mwh": 158.67,
-      "net_exports_mw": -4629.4
-    },
-    {
-      "date": "2026-09-27T04:00",
-      "solar_mw": 0.2,
-      "wind_onshore_mw": 15549.3,
-      "wind_offshore_mw": 1746.3,
-      "price_eur_mwh": 159.34,
-      "net_exports_mw": -854.8
-    },
-    {
-      "date": "2026-09-27T05:00",
-      "solar_mw": 1398.7,
-      "wind_onshore_mw": 17651.5,
-      "wind_offshore_mw": 1825.2,
-      "price_eur_mwh": 151.2,
-      "net_exports_mw": 1125.4
-    },
-    {
-      "date": "2026-09-27T06:00",
-      "solar_mw": 10583.0,
-      "wind_onshore_mw": 16310.8,
-      "wind_offshore_mw": 1860.9,
-      "price_eur_mwh": 127.7,
-      "net_exports_mw": 5188.3
-    },
-    {
-      "date": "2026-09-27T07:00",
-      "solar_mw": 24761.5,
-      "wind_onshore_mw": 13714.3,
-      "wind_offshore_mw": 2544.1,
-      "price_eur_mwh": 56.74,
-      "net_exports_mw": 11041.0
-    },
-    {
-      "date": "2026-09-27T08:00",
-      "solar_mw": 36967.8,
-      "wind_onshore_mw": 9679.2,
-      "wind_offshore_mw": 3596.5,
-      "price_eur_mwh": 1.39,
-      "net_exports_mw": 15773.1
-    },
-    {
-      "date": "2026-09-27T09:00",
-      "solar_mw": 43221.7,
-      "wind_onshore_mw": 6094.0,
-      "wind_offshore_mw": 3722.4,
-      "price_eur_mwh": -0.07,
-      "net_exports_mw": 17245.4
-    },
-    {
-      "date": "2026-09-27T10:00",
-      "solar_mw": 44705.7,
-      "wind_onshore_mw": 4865.8,
-      "wind_offshore_mw": 3037.4,
-      "price_eur_mwh": -1.95,
-      "net_exports_mw": 22994.6
-    },
-    {
-      "date": "2026-09-27T11:00",
-      "solar_mw": 44219.6,
-      "wind_onshore_mw": 5018.1,
-      "wind_offshore_mw": 2306.9,
-      "price_eur_mwh": -2.49,
-      "net_exports_mw": 20134.1
-    },
-    {
-      "date": "2026-09-27T12:00",
-      "solar_mw": 41403.2,
-      "wind_onshore_mw": 6453.4,
-      "wind_offshore_mw": 1906.4,
-      "price_eur_mwh": -0.84,
-      "net_exports_mw": 19808.9
-    },
-    {
-      "date": "2026-09-27T13:00",
-      "solar_mw": 36311.9,
-      "wind_onshore_mw": 9779.3,
-      "wind_offshore_mw": 2874.7,
-      "price_eur_mwh": -0.01,
-      "net_exports_mw": 20174.5
-    },
-    {
-      "date": "2026-09-27T14:00",
-      "solar_mw": 27095.8,
-      "wind_onshore_mw": 13708.0,
-      "wind_offshore_mw": 3426.1,
-      "price_eur_mwh": 13.1,
-      "net_exports_mw": 15992.6
-    },
-    {
-      "date": "2026-09-27T15:00",
-      "solar_mw": 13997.2,
-      "wind_onshore_mw": 15540.5,
-      "wind_offshore_mw": 3885.0,
-      "price_eur_mwh": 114.26,
-      "net_exports_mw": 8855.8
-    },
-    {
-      "date": "2026-09-27T16:00",
-      "solar_mw": 13997.2,
-      "wind_onshore_mw": 15540.5,
-      "wind_offshore_mw": 3885.0,
-      "price_eur_mwh": 186.21,
-      "net_exports_mw": 8855.8
-    },
     {
       "date": "2026-09-27T17:00",
       "solar_mw": 17.0,
@@ -17293,6 +17109,190 @@
       "wind_offshore_mw": 4542.1,
       "price_eur_mwh": 150.68,
       "net_exports_mw": -5662.7
+    },
+    {
+      "date": "2026-12-25T19:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11741.0,
+      "wind_offshore_mw": 6758.9,
+      "price_eur_mwh": 149.87,
+      "net_exports_mw": -6309.7
+    },
+    {
+      "date": "2026-12-25T20:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 12267.3,
+      "wind_offshore_mw": 6332.1,
+      "price_eur_mwh": 146.43,
+      "net_exports_mw": -6245.2
+    },
+    {
+      "date": "2026-12-25T21:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11644.4,
+      "wind_offshore_mw": 5967.0,
+      "price_eur_mwh": 148.2,
+      "net_exports_mw": -5750.6
+    },
+    {
+      "date": "2026-12-25T22:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11166.7,
+      "wind_offshore_mw": 6609.7,
+      "price_eur_mwh": 136.26,
+      "net_exports_mw": -5101.1
+    },
+    {
+      "date": "2026-12-25T23:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11423.6,
+      "wind_offshore_mw": 6776.4,
+      "price_eur_mwh": 109.76,
+      "net_exports_mw": -3433.1
+    },
+    {
+      "date": "2026-12-26T00:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 12151.0,
+      "wind_offshore_mw": 6687.9,
+      "price_eur_mwh": 103.43,
+      "net_exports_mw": -2321.4
+    },
+    {
+      "date": "2026-12-26T01:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 12141.2,
+      "wind_offshore_mw": 6415.0,
+      "price_eur_mwh": 91.57,
+      "net_exports_mw": -2921.9
+    },
+    {
+      "date": "2026-12-26T02:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11849.4,
+      "wind_offshore_mw": 6111.0,
+      "price_eur_mwh": 83.51,
+      "net_exports_mw": -4055.6
+    },
+    {
+      "date": "2026-12-26T03:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11614.9,
+      "wind_offshore_mw": 6817.1,
+      "price_eur_mwh": 81.95,
+      "net_exports_mw": -4936.7
+    },
+    {
+      "date": "2026-12-26T04:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11022.8,
+      "wind_offshore_mw": 7288.3,
+      "price_eur_mwh": 80.92,
+      "net_exports_mw": -5799.5
+    },
+    {
+      "date": "2026-12-26T05:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11209.0,
+      "wind_offshore_mw": 7422.1,
+      "price_eur_mwh": 83.0,
+      "net_exports_mw": -5575.9
+    },
+    {
+      "date": "2026-12-26T06:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 11985.6,
+      "wind_offshore_mw": 7241.2,
+      "price_eur_mwh": 87.14,
+      "net_exports_mw": -5949.5
+    },
+    {
+      "date": "2026-12-26T07:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 12966.9,
+      "wind_offshore_mw": 6915.5,
+      "price_eur_mwh": 99.68,
+      "net_exports_mw": -7512.2
+    },
+    {
+      "date": "2026-12-26T08:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 13444.7,
+      "wind_offshore_mw": 7144.7,
+      "price_eur_mwh": 100.33,
+      "net_exports_mw": -9368.7
+    },
+    {
+      "date": "2026-12-26T09:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 14203.6,
+      "wind_offshore_mw": 6928.9,
+      "price_eur_mwh": 91.63,
+      "net_exports_mw": -11352.5
+    },
+    {
+      "date": "2026-12-26T10:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 15513.4,
+      "wind_offshore_mw": 7073.5,
+      "price_eur_mwh": 84.49,
+      "net_exports_mw": -13285.7
+    },
+    {
+      "date": "2026-12-26T11:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 16901.5,
+      "wind_offshore_mw": 6859.4,
+      "price_eur_mwh": 81.01,
+      "net_exports_mw": -12274.0
+    },
+    {
+      "date": "2026-12-26T12:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 17751.8,
+      "wind_offshore_mw": 6867.8,
+      "price_eur_mwh": 79.82,
+      "net_exports_mw": -10249.8
+    },
+    {
+      "date": "2026-12-26T13:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 18489.3,
+      "wind_offshore_mw": 6800.5,
+      "price_eur_mwh": 90.67,
+      "net_exports_mw": -7421.6
+    },
+    {
+      "date": "2026-12-26T14:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 19835.5,
+      "wind_offshore_mw": 6906.6,
+      "price_eur_mwh": 97.25,
+      "net_exports_mw": -4298.8
+    },
+    {
+      "date": "2026-12-26T15:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 22658.6,
+      "wind_offshore_mw": 6798.4,
+      "price_eur_mwh": 101.55,
+      "net_exports_mw": -584.6
+    },
+    {
+      "date": "2026-12-26T16:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 22658.6,
+      "wind_offshore_mw": 6798.4,
+      "price_eur_mwh": 96.32,
+      "net_exports_mw": -584.6
+    },
+    {
+      "date": "2026-12-26T17:00",
+      "solar_mw": 0.0,
+      "wind_onshore_mw": 22658.6,
+      "wind_offshore_mw": 6798.4,
+      "price_eur_mwh": 92.14,
+      "net_exports_mw": -584.6
     }
   ]
 }
